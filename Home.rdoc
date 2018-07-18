@@ -1,4 +1,5 @@
 == On Linux
+Reference link: https://dcamero.azurewebsites.net/shadowsocksr.html#linux
 === prerequisite packages 
 * sudo apt-get install git python-m2crypto libsodium18
 === initial ShadowsocksR configuration file:
