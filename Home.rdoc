@@ -31,3 +31,7 @@
 * sudo python local.py -c /etc/shadowsocks.json -d start
 === Check that it is running okay:
 * sudo tail /var/log/shadowsocksr.log
+=== set browser
+* install SwitchyOmega add-on on browser for chrome or firefox
+* set proxy in SwitchyOmega : SOCKS5  127.0.0.1 1080
+* choose proxy (not system proxy) in SwitchyOmega
