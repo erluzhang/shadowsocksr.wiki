@@ -37,3 +37,4 @@ vim /etc/shadowsocks.json
 * install SwitchyOmega add-on on browser for chrome or firefox
 * set proxy in SwitchyOmega : SOCKS5  127.0.0.1 1080
 * choose proxy (not system proxy) in SwitchyOmega
+
