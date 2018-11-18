@@ -6,16 +6,16 @@ Reference link: https://dcamero.azurewebsites.net/shadowsocksr.html#linux
 * cp shadowsocksr/config.json /etc/shadowsocks.json 
 vim /etc/shadowsocks.json
 {
-    "server": "35.229.225.112",
+    "server": "xxx.xxx.xxx.xxx",
     "server_ipv6": "::",
-    "server_port": 4399,
+    "server_port": xxxx,
     "local_address": "127.0.0.1",
     "local_port": 1080,
-    "password": "szxt1111",
+    "password": "xxxxx",
     "method": "rc4-md5",
-    "protocol": "auth_sha1_v4",
+    "protocol": "origin",
     "protocol_param": "",
-    "obfs": "tls1.2_ticket_auth",
+    "obfs": "plain",
     "obfs_param": "",
     "speed_limit_per_con": 0,
     "speed_limit_per_user": 0,
